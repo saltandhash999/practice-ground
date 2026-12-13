@@ -57,6 +57,8 @@ find /app -maxdepth 3 -name views.py
 `/app/pygoat/introduction/views.py`
 
 В файле обнаружена функция `sql_lab(request)`, отвечающая за обработку запросов в рамках лабораторной работы SQL Injection.
+<img width="1632" height="957" alt="Screenshot 2026-12-12 221152" src="https://github.com/user-attachments/assets/69b47ba0-4a2f-4db3-9328-757bfb91facb" />
+
 
 В ходе анализа выделены следующие участки исходного кода:
 
